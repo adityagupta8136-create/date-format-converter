@@ -22,7 +22,8 @@ date-format-converter/
 ├── date_converter.py   # Main Python script
 ├── B'day.txt           # Sample input text file with dates
 ├── README.md           # Project overview and usage instructions
-├── PROJECT_REPORT.md   # Detailed project report
+├── PROJECT_REPORT.pdf  # Formatted PDF project report
+├── PROJECT_REPORT.md   # Markdown version of the project report
 └── .gitignore          # Standard Python ignore rules
 ```
 
